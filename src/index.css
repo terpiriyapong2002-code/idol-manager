@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌟 Base Styles */
+body {
+  @apply bg-gray-100 text-gray-900 flex justify-center items-center min-h-screen m-0 font-sans;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 🎨 Code Font */
+code {
+  @apply font-mono text-purple-600;
+}
+
+/* 🪄 Optional Styling Enhancements */
+input, button, select, textarea {
+  @apply border border-gray-300 rounded-md p-2 text-sm;
+}
+
+button {
+  @apply bg-blue-500 hover:bg-blue-600 text-white font-semibold transition-colors duration-200;
+}
+
+/* 🧱 Card Layouts */
+.card {
+  @apply bg-white p-6 rounded-2xl shadow-lg max-w-md w-full text-center;
+}
+
+h1 {
+  @apply text-3xl font-bold mb-4;
+}
+
+label {
+  @apply block text-sm font-medium text-left mb-1;
+}
